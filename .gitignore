@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Env
+.env
+
+# Database
+*.db
+
+# OS
+.DS_Store
+
+# Logs
+*.log
